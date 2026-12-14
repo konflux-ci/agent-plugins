@@ -152,7 +152,7 @@ konflux-ci/release-service-catalog-e2e-base:
     clarification: Base images for release catalog e2e tests
 
 konflux-ci/notification-service:
-  - team: vanguard
+  - team: prodsec-spog
     clarification: PipelineRun results notifier
 
 konflux-ci/project-controller:
