@@ -1,0 +1,7 @@
+name: Product Security SPoG
+jira_project: SPOG
+jira_components: []
+description: >
+  PipelineRun Results Notifier (notification-service), including its ring
+  promotions and AWS SNS credential integration, and downstream consumption
+  of Konflux build results (SAST findings) in the SPoG security platform.

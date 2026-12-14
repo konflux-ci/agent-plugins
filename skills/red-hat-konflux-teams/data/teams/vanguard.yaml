@@ -4,5 +4,4 @@ jira_components:
   - Vanguard
 description: >
   Konflux-CI Upstream, Caching, Project Controller (multi-version),
-  Environment as a Service (EaaS), PipelineRun Results Notifier,
-  Internal Cluster Tooling.
+  Environment as a Service (EaaS), Internal Cluster Tooling.
