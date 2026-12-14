@@ -289,6 +289,16 @@ Install and upgrade pipeline components across Konflux environments, Pipelines-a
 | konflux-ci/sprayproxy | Spray proxy for Pipelines-as-Code |
 | konflux-ci/tekton-kueue | Kueue integration for Tekton pipelines |
 
+## Product Security SPoG
+
+**JIRA Project:** SPOG
+
+PipelineRun Results Notifier (notification-service), including its ring promotions and AWS SNS credential integration, and downstream consumption of Konflux build results (SAST findings) in the SPoG security platform.
+
+| Repository | Clarification |
+|---|---|
+| konflux-ci/notification-service | PipelineRun results notifier |
+
 ## Release
 
 **JIRA Project:** RELEASE
@@ -469,7 +479,7 @@ UX Design and Research.
 
 **JIRA Components (KONFLUX):** Vanguard
 
-Konflux-CI Upstream, Caching, Project Controller (multi-version), Environment as a Service (EaaS), PipelineRun Results Notifier, Internal Cluster Tooling.
+Konflux-CI Upstream, Caching, Project Controller (multi-version), Environment as a Service (EaaS), Internal Cluster Tooling.
 
 | Repository | Clarification |
 |---|---|
@@ -486,7 +496,6 @@ Konflux-CI Upstream, Caching, Project Controller (multi-version), Environment as
 | konflux-ci/image-rbac-proxy | RBAC proxy for image access |
 | konflux-ci/konflux-ci | Upstream Konflux CI deployment |
 | konflux-ci/konflux-ci.github.io | Konflux CI website |
-| konflux-ci/notification-service | PipelineRun results notifier |
 | konflux-ci/oauth2-proxy | OAuth2 proxy deployment |
 | konflux-ci/pr-review-webhook | PR review webhook service |
 | konflux-ci/project-controller | Multi-version project controller |

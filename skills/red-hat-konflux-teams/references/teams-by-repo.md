@@ -96,7 +96,7 @@
 | konflux-ci/multi-arch-konflux-sample | Developer Productivity | KFLUXDP | Multi-arch Konflux sample application |
 | konflux-ci/multi-platform-controller | Infrastructure | KFLUXINFRA | Multi-architecture build controller |
 | konflux-ci/namespace-lister | Infrastructure | KFLUXINFRA | Namespace listing utility |
-| konflux-ci/notification-service | Vanguard | KFLUXVNGD | PipelineRun results notifier |
+| konflux-ci/notification-service | Product Security SPoG | SPOG | PipelineRun results notifier |
 | konflux-ci/oauth2-proxy | Vanguard | KFLUXVNGD | OAuth2 proxy deployment |
 | konflux-ci/olm-operator-konflux-sample | Operator Foundry | CLOUDDST | Sample OLM operator for Konflux |
 | konflux-ci/operator-foundry | Operator Foundry | CLOUDDST | Operator build and test infrastructure |
