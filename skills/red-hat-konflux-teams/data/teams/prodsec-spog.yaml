@@ -1,6 +1,7 @@
 name: Product Security SPoG
 jira_project: SPOG
-jira_components: []
+jira_components:
+  - konflux-notification-service
 description: >
   PipelineRun Results Notifier (notification-service), including its ring
   promotions and AWS SNS credential integration, and downstream consumption

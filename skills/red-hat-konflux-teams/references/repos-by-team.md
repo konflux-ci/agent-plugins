@@ -293,6 +293,8 @@ Install and upgrade pipeline components across Konflux environments, Pipelines-a
 
 **JIRA Project:** SPOG
 
+**JIRA Components (KONFLUX):** konflux-notification-service
+
 PipelineRun Results Notifier (notification-service), including its ring promotions and AWS SNS credential integration, and downstream consumption of Konflux build results (SAST findings) in the SPoG security platform.
 
 | Repository | Clarification |
